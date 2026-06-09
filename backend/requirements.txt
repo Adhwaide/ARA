@@ -1,0 +1,11 @@
+fastapi==0.110.0
+uvicorn==0.28.0
+sqlalchemy==2.0.28
+feedparser==6.0.11
+requests==2.31.0
+sentence-transformers==2.5.1
+numpy==1.26.4
+networkx==3.2.1
+ollama==0.1.7
+pydantic==2.6.4
+pytest==8.1.1
